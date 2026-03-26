@@ -1,0 +1,56 @@
+============================================================
+  Context AI — Demo Questions Cheat Sheet
+  Try these after ingesting the sample documents below
+============================================================
+
+------------------------------------------------------------
+  employee_handbook.pdf  (Acme Corp Employee Handbook)
+------------------------------------------------------------
+
+Beginner questions (single fact lookup):
+  - How many days of annual leave do employees get?
+  - What is the sick leave policy?
+  - How many days notice do I need to give if I've worked here for 2 years?
+  - Can I work from home, and if so how many days a week?
+  - What is the L&D budget per employee?
+
+Intermediate questions (multi-section reasoning):
+  - What happens to my unused annual leave at the end of the year?
+  - What are the steps in the disciplinary process?
+  - If I have a baby, what parental leave am I entitled to?
+  - What benefits does the company provide around health and pension?
+
+Good "not in the document" test:
+  - What is the company's office address?
+    (Context AI should say it can't find this — good demo of honesty)
+
+------------------------------------------------------------
+  saas_subscription_agreement.pdf  (NovaSoft SaaS Contract)
+------------------------------------------------------------
+
+Beginner questions:
+  - What is the uptime guarantee?
+  - How many days notice does the provider need to give before raising prices?
+  - What happens to my data when the contract ends?
+  - What is the late payment penalty?
+
+Intermediate questions (clause-level detail):
+  - What service credits am I entitled to if uptime drops below 99%?
+  - Under what conditions can either party terminate the agreement immediately?
+  - What are the restrictions on how I can use the software?
+  - How is liability limited in this contract?
+
+Comparison / synthesis question:
+  - Summarise the key obligations of the customer under this agreement.
+
+Good "not in the document" test:
+  - What is the monthly subscription price?
+    (Not in the doc — DocChat should say so)
+
+------------------------------------------------------------
+  Try with both docs ingested at the same time:
+------------------------------------------------------------
+  - Which document mentions confidentiality obligations?
+  - What do both documents say about termination?
+
+============================================================
